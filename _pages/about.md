@@ -76,7 +76,7 @@ Bowen Jing, Mingxin Wang, <b>Ruiyang Hao</b>, Chenchen Ge, Hanwen Shen, Junjie H
 <div class='paper-box-text' markdown="1">
 [CounterScene: Counterfactual Causal Reasoning in Generative World Models for Safety-Critical Closed-Loop Evaluation](https://arxiv.org/pdf/2603.21104)
 
-Bowen Jing<sup>\*</sup>, <b>Ruiyang Hao<sup>\*</sup></b>, Weitao Zhou, Haibao Yu (\* means equal contributions)
+Bowen Jing<sup>\*</sup>, <b>Ruiyang Hao<sup>\*</sup></b>, Haoyun Tang, Weitao Zhou, Haibao Yu (\* means equal contributions)
 
 arXiv: 2603.21104, <i>Under Review</i>. [**_Project_**](https://github.com/TuojingAI/CounterScene), [**_Ref_**](https://ry-hao.top/files/CounterScene.txt), [![Stars](https://img.shields.io/github/stars/TuojingAI/CounterScene?style=flat&logo=github)](https://github.com/TuojingAI/CounterScene)
 
@@ -86,16 +86,18 @@ arXiv: 2603.21104, <i>Under Review</i>. [**_Project_**](https://github.com/Tuoji
 </div>
 </div>
 
+- [ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts](https://arxiv.org/abs/2607.28993), Mingxin Wang, Bin Hu, Bin Qian, Kaitao Jiang, Haoning Wu, Feng Yan, Bowen Jing, <b>Ruiyang Hao</b>, Enyi Wang, Kangning Niu, Yandan Yang, Mu Xu, Yan Wang, Houde Liu, Tianlun Li. <i>The 41th Annual AAAI Conference on Artificial Intelligence (AAAI 2027)</i>, 2027. [**_Project_**](https://thu-wangmx.github.io/st-wam/), [**_Ref_**](https://ry-hao.top/files/st-wam.txt), [![Stars](https://img.shields.io/github/stars/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model?style=flat&logo=github)](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)
+
 - [ReconDrive: Fast Feed-Forward 4D Gaussian Splatting for Autonomous Driving Scene Reconstruction](https://arxiv.org/abs/2603.07552), Haibao Yu, Kuntao Xiao, Jiahang Wang, <b>Ruiyang Hao</b>, Yuxin Huang, Guoran Hu, Haifang Qin, Bowen Jing, Yuntian Bo, Ping Luo. arXiv: 2603.07552, <i>Under Review</i>, 2026. [**_Project_**](https://github.com/TuojingAI/ReconDrive), [**_Ref_**](https://ry-hao.top/files/recondrive.txt), [![Stars](https://img.shields.io/github/stars/TuojingAI/ReconDrive?style=flat&logo=github)](https://github.com/TuojingAI/ReconDrive)
 
-- [ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts](https://arxiv.org/abs/2607.28993), Mingxin Wang, Bin Hu, Bin Qian, Kaitao Jiang, Haoning Wu, Feng Yan, Bowen Jing, <b>Ruiyang Hao</b>, Enyi Wang, Kangning Niu, Yandan Yang, Mu Xu, Yan Wang, Houde Liu, Tianlun Li. arXiv: 2607.28993, 2026. [**_Project_**](https://thu-wangmx.github.io/st-wam/), [**_Ref_**](https://ry-hao.top/files/st-wam.txt), [![Stars](https://img.shields.io/github/stars/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model?style=flat&logo=github)](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)
+- [CrashDojo: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners](https://arxiv.org/abs/2611.35682), Bowen Jing, Haoyun Tang, <b>Ruiyang Hao</b>, Chenchen Ge, Weitao Zhou, Haibao Yu. arXiv: 2611.35682, <i>Under Review</i>, 2026. [**_Project_**](https://crashdojo.github.io/), [**_Ref_**](https://ry-hao.top/files/crashdojo.txt), [![Stars](https://img.shields.io/github/stars/HaoyunT/CrashDojo?style=flat&logo=github)](https://github.com/HaoyunT/CrashDojo)
 
 ## Perception, Planning and Simulation for Autonomous Driving
 
 <div class='paper-box'>
 <div class='paper-box-image'><div><div class="badge">AAAI 2026 (Oral)</div> <img src='images/styledrive.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[StyleDrive: Towards Driving-Style Aware Benchmarking of End-to-End Autonomous Driving](https://arxiv.org/pdf/2506.23982)
+[StyleDrive: Towards Driving-Style Aware Benchmarking of End-to-End Autonomous Driving](https://ojs.aaai.org/index.php/AAAI/article/view/42463)
 
 <b>Ruiyang Hao</b>, Bowen Jing, Haibao Yu, Zaiqing Nie
 
@@ -109,13 +111,13 @@ arXiv: 2603.21104, <i>Under Review</i>. [**_Project_**](https://github.com/Tuoji
 </div>
 
 <div class='paper-box'>
-<div class='paper-box-image'><div><div class="badge">Under Review</div> <img src='images/DriveE2E.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-image'><div><div class="badge">TMLR 2026</div> <img src='images/DriveE2E.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
-[DriveE2E: Closed-Loop Benchmark for End-to-End Autonomous Driving through Real-to-Simulation](https://arxiv.org/pdf/2509.23922)
+[DriveE2E: An Infrastructure-Grounded Ego-Closed-Loop Replay Benchmark for End-to-End Autonomous Driving](https://openreview.net/forum?id=9G8Y6jW6zC)
 
 Haibao Yu<sup>\*</sup>, Wenxian Yang<sup>\*</sup>, <b>Ruiyang Hao<sup>\*</sup></b>, Chuanye Wang<sup>\*</sup>, Jiaru Zhong<sup>\*</sup>, Ping Luo, Zaiqing Nie (\* means equal contributions)
 
-arXiv: 2509.23922, <i>Under Review</i>. [**_Project_**](https://github.com/AIR-THU/DriveE2E), [**_Ref_**](https://ry-hao.top/files/drivee2e.txt), [![Stars](https://img.shields.io/github/stars/AIR-THU/DriveE2E?style=flat&logo=github)](https://github.com/AIR-THU/DriveE2E)
+<i>Transactions on Machine Learning Research (TMLR)</i>, 2026. [**_Project_**](https://github.com/AIR-THU/DriveE2E), [**_Ref_**](https://ry-hao.top/files/drivee2e.txt), [![Stars](https://img.shields.io/github/stars/AIR-THU/DriveE2E?style=flat&logo=github)](https://github.com/AIR-THU/DriveE2E)
 
 - Infra-view-enhanced real2sim framework for realistic closed-loop evaluation.
 - 15 high-fidelity digital twins & 800 infra-sensor diverse scenarios.

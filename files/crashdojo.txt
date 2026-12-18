@@ -1,0 +1,6 @@
+@article{jing2026crashdojo,
+  title={{CrashDojo}: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners},
+  author={Jing, Bowen and Tang, Haoyun and Hao, Ruiyang and Ge, Chenchen and Zhou, Weitao and Yu, Haibao},
+  journal={arXiv preprint arXiv:2611.35682},
+  year={2026}
+}

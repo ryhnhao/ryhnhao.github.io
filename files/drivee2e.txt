@@ -1,6 +1,7 @@
-@article{yu2025drivee2e,
-  title={DriveE2E: Closed-Loop Benchmark for End-to-End Autonomous Driving through Real-to-Simulation},
+@article{yu2026drivee2e,
+  title={{DriveE2E}: An Infrastructure-Grounded Ego-Closed-Loop Replay Benchmark for End-to-End Autonomous Driving},
   author={Yu, Haibao and Yang, Wenxian and Hao, Ruiyang and Wang, Chuanye and Zhong, Jiaru and Luo, Ping and Nie, Zaiqing},
-  journal={arXiv preprint arXiv:2509.23922},
-  year={2025}
+  journal={Transactions on Machine Learning Research},
+  year={2026},
+  url={https://openreview.net/forum?id=9G8Y6jW6zC}
 }
